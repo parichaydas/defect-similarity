@@ -1,0 +1,6 @@
+qdrant-client>=1.20.0
+sentence-transformers>=3.0.0   # CLIP (clip-ViT-B-32): image + text in one embedding space
+pillow>=10.0
+numpy>=1.26
+streamlit>=1.40
+# ultralytics>=8.3             # optional: real YOLO defect detector (set YOLO_WEIGHTS=path/to/best.pt)

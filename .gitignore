@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+.env.local
+
+# Qdrant local storage (Docker volume)
+qdrant_storage/
+
+# Generated synthetic dataset & validation previews (recreated via generate_sample_data.py)
+data/images/
+data/queries/
+data/detector_previews/
+data/manifest.json
+data/detector_validation.json
+
+# Backups & OS files
+*.backup
+*.step08_backup
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

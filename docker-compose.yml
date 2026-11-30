@@ -1,0 +1,13 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.1
+    container_name: defect-qdrant
+
+    ports:
+      - "16436:6333"
+      - "16437:6334"
+
+    volumes:
+      - ./qdrant_storage:/qdrant/storage
+
+    restart: unless-stopped
